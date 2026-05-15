@@ -1,6 +1,6 @@
 import { ExternalLink, Github } from "lucide-react";
 import flight from "../assets/flight.png";
-import space from "../assets/space.png";
+import Antariks from "../assets/Antariks.png";
 import onlinelo from "../assets/onlinelo.png";
 export default function Projects() {
   const projects = [
@@ -20,9 +20,9 @@ export default function Projects() {
         "Built a real-time space weather monitoring system that fetches and analyzes live solar event data, evaluates alert severity, and delivers instant notifications for potential communication and navigation disruptions.",
       tech: ["Java", "SpringBoot", "Docker", "REST APIs", "NOAA APIs"],
       // gradient: "from-cyan-400 to-blue-500",
-      image: space,
+      image: Antariks,
       codeLink: "https://github.com/apurv99-cloud/Space-Weather-Monitoring-System",
-      // demoLink: "https://taskmanager.demo.com",
+      demoLink: "https://space-weather-monitoring-system.vercel.app/",
     },
     {
       title: "OnlineLo - Ecom",
